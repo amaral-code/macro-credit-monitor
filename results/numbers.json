@@ -1,0 +1,124 @@
+{
+  "surveys_until": "2026-12-18",
+  "ipca_until": "2026-11",
+  "credit_until": "2026-10",
+  "now": {
+    "ipca_12m": 4.8164,
+    "selic": 13.75,
+    "unemployment": 5.1,
+    "inflation_expected": {
+      "focus": 5.5211,
+      "low": 4.0427,
+      "high": 9.5707
+    },
+    "selic_expected": {
+      "focus": 12.75,
+      "low": 9.725,
+      "high": 16.133
+    }
+  },
+  "inflation": {
+    "all": {
+      "n": 289,
+      "bias": 1.0484,
+      "bias_low": 0.1619,
+      "bias_high": 1.9349,
+      "mae": 1.8047,
+      "too_low": 0.654
+    },
+    "last_ten_years": {
+      "n": 120,
+      "bias": 0.6301,
+      "bias_low": -0.826,
+      "bias_high": 2.0863,
+      "mae": 1.7599,
+      "too_low": 0.5333
+    },
+    "naive": {
+      "n": 289,
+      "bias": -0.1378,
+      "bias_low": -1.2346,
+      "bias_high": 0.959,
+      "mae": 2.4435,
+      "too_low": 0.5052
+    },
+    "target": {
+      "n": 289,
+      "bias": 1.8763,
+      "bias_low": 0.8626,
+      "bias_high": 2.89,
+      "mae": 2.2974,
+      "too_low": 0.7751
+    },
+    "gain_over_naive": {
+      "points": 0.6389,
+      "low": 0.0339,
+      "high": 1.2438
+    },
+    "gain_over_target": {
+      "points": 0.4927,
+      "low": 0.2114,
+      "high": 0.774
+    },
+    "window_one_month_later": {
+      "n": 288,
+      "bias": 1.028,
+      "bias_low": 0.1233,
+      "bias_high": 1.9327,
+      "mae": 1.8613,
+      "too_low": 0.6285
+    },
+    "range_held": 0.7431
+  },
+  "selic": {
+    "all": {
+      "n": 252,
+      "bias": 0.2433,
+      "bias_low": -0.763,
+      "bias_high": 1.2496,
+      "mae": 2.1435,
+      "too_low": 0.5278
+    },
+    "last_ten_years": {
+      "n": 120,
+      "bias": 0.6686,
+      "bias_low": -1.0429,
+      "bias_high": 2.3801,
+      "mae": 2.4272,
+      "too_low": 0.525
+    },
+    "naive": {
+      "n": 252,
+      "bias": -0.2361,
+      "bias_low": -1.5955,
+      "bias_high": 1.1233,
+      "mae": 2.8591,
+      "too_low": 0.4167
+    },
+    "gain_over_naive": {
+      "points": 0.7156,
+      "low": 0.2431,
+      "high": 1.1881
+    },
+    "range_held": 0.7486,
+    "when_up": {
+      "n": 97.0,
+      "change": 3.3737,
+      "error": 2.6339,
+      "mae": 2.6469
+    },
+    "when_down": {
+      "n": 122.0,
+      "change": -3.1557,
+      "error": -1.7185,
+      "mae": 2.0505
+    }
+  },
+  "private_payroll": {
+    "rate": 54.93,
+    "rate_change": -4.11,
+    "over_selic": 41.18,
+    "late": 10.8,
+    "late_change": 5.65
+  }
+}
